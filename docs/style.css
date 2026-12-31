@@ -38,3 +38,8 @@ footer{padding:1.5rem 0 3rem;color:var(--quiet)}
 @media (forced-colors:active){.steps li[aria-current]{border:3px solid}}
 h4{margin:1.2rem 0 .3rem;font-size:1.05rem}
 h5{margin:1rem 0 .3rem;font-size:1rem}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:.5rem 0}
+caption{text-align:left;font-weight:700;padding:.3rem 0}
+th,td{border:1px solid var(--line);padding:.5rem .7rem;text-align:left;vertical-align:top}
+th{background:var(--soft)}

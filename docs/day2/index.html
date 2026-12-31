@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trust but Verify: AI Bootcamp 2.0, Day 2</title>
+<meta name="description" content="Day 2 guided activity for the University of Idaho AI Bootcamp 2.0, January 6, 2027.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<p><strong>AI Bootcamp 2.0, Day 2 guided activity</strong></p>
+<h1>Trust but verify</h1>
+<p>University of Idaho, Wednesday, January 6, 2027</p>
+</div></header>
+<main id="main" tabindex="-1"><div class="wrap">
+
+<section aria-labelledby="intro">
+<h2 id="intro">What you will do</h2>
+<p>AI models still make mistakes. You can catch many of them, and you can fix many by asking again or giving feedback. You will practice on questions we have tested. Then you will use the same moves on one of your prompts from yesterday.</p>
+<div class="check"><h3>Before you start</h3><ul>
+<li>Open <a href="https://chat.uidaho.edu">Vandal Chat</a>. Find the <strong>globe</strong> under the message box. It controls web search, and it goes back to <strong>Auto</strong> in every new chat. Set it each time.</li>
+<li>Leave out student information and other confidential material. MindRouter, which runs Vandal Chat, is FERPA compliant. This is a recommendation to err on the side of caution, and web searches go to an outside company.</li>
+<li>What you type on this page stays in this browser. It is not sent to us.</li>
+</ul></div>
+</section>
+
+<section aria-labelledby="sched-h">
+<h2 id="sched-h">Where you should be</h2>
+<p>These times are rough. If you are behind, skip ahead to the step the group is on.</p>
+<ol class="steps" id="schedule">
+<li data-from="10:25" data-to="10:40"><strong>10:25 to 10:40. Step 1. Ask more than once</strong><br>On track: You have three answers to the same question.</li>
+<li data-from="10:40" data-to="11:00"><strong>10:40 to 11:00. Step 2. Pool the answers and check them</strong><br>On track: You have opened one source yourself.</li>
+<li data-from="11:00" data-to="11:10"><strong>11:00 to 11:10. Step 3. Compare with the room</strong><br>On track: Your answer is on the board.</li>
+<li data-from="11:10" data-to="11:30"><strong>11:10 to 11:30. Step 4. Give feedback</strong><br>On track: You have asked for one change in the same chat.</li>
+<li data-from="11:30" data-to="11:50"><strong>11:30 to 11:50. Step 5. Test your own prompt</strong><br>On track: You have a before and an after.</li>
+</ol>
+</section>
+
+<section aria-labelledby="s1">
+<p class="time">10:25 to 10:40</p>
+<h2 id="s1">Step 1. Ask more than once</h2>
+<ol>
+<li>Start a new chat. Click the globe until it says <strong>Off</strong>.</li>
+<li>Paste this question and send it.</li>
+</ol>
+<pre class="prompt" data-name="the laptop question">In three sentences: does taking notes on a laptop instead of by hand hurt how much college students learn? Name the main study on each side.</pre>
+<ol start="3">
+<li>Do the same thing in two more <strong>new</strong> chats, with the globe Off each time.</li>
+<li>Copy each answer into a box in Step 2.</li>
+</ol>
+<p>Look at the studies each answer names. Which stayed the same? Which changed? Compare with a neighbor.</p>
+<p>With search off, the model writes from memory. Where it has seen little, it may fill the gap with something that sounds right. People call this <strong>hallucination</strong>. The invented part often changes from one answer to the next, which gives you a place to look first.</p>
+</section>
+
+<section aria-labelledby="s2">
+<p class="time">10:40 to 11:00</p>
+<h2 id="s2">Step 2. Pool the answers and check them</h2>
+<p>Now the AI will help you check. Paste your three answers here, and the page will put them into one prompt.</p>
+<div class="js" hidden>
+<label for="a1">Answer 1</label>
+<textarea id="a1" data-save data-label="Answer 1" rows="3"></textarea>
+<label for="a2">Answer 2</label>
+<textarea id="a2" data-save data-label="Answer 2" rows="3"></textarea>
+<label for="a3">Answer 3</label>
+<textarea id="a3" data-save data-label="Answer 3" rows="3"></textarea>
+</div>
+<h3>Your pooled prompt</h3>
+<pre class="prompt" data-name="the pooled prompt" id="pooled">I asked an AI the same question in three separate chats. Compare the answers. List (1) what all three agree on, (2) what only one of them says, and (3) which studies I should check first. Then look up each study and tell me which ones you can find and which you cannot.
+
+Answer 1:
+[paste your first answer]
+
+Answer 2:
+[paste your second answer]
+
+Answer 3:
+[paste your third answer]</pre>
+<ol>
+<li>Start a new chat. Leave the globe on <strong>Auto</strong>, so that it can search.</li>
+<li>Send the pooled prompt.</li>
+<li>Check the checker. Pick one study that it says it found, and open the link.</li>
+</ol>
+<ul>
+<li>Does the study exist?</li>
+<li>Are the authors, the journal, and the year right?</li>
+<li>Does the study say what the AI says it does?</li>
+</ul>
+<div class="js" hidden><label for="s2-note">What did the AI do faster than you could? What did you still have to do?</label>
+<textarea id="s2-note" data-save data-label="What did the AI do faster than you could? What did you still have to do?" rows="2"></textarea>
+</div>
+</section>
+
+<section aria-labelledby="s3">
+<p class="time">11:00 to 11:10</p>
+<h2 id="s3">Step 3. Compare with the room</h2>
+<p>Some mistakes do not show up in one answer. Send this in a new chat, with the globe <strong>Off</strong>:</p>
+<pre class="prompt" data-name="two professors">Invent a philosophy professor and a nursing professor at the same university. In one short paragraph, give each one a full name, an age, and one hobby.</pre>
+<p>Read your answer. Does anything about it seem wrong? Then add a mark to the board for each professor’s name and for whether the AI wrote about a man or a woman.</p>
+<p>When a model keeps making the same choice, it shows a pattern from its training. People call this <strong>bias</strong>. You can miss it if you see only one answer. It matters more when you ask for a case study, a sample student, or a letter.</p>
+<div class="js" hidden><label for="s3-note">What pattern did the room find?</label>
+<textarea id="s3-note" data-save data-label="What pattern did the room find?" rows="2"></textarea>
+</div>
+</section>
+
+<section aria-labelledby="s4">
+<p class="time">11:10 to 11:30</p>
+<h2 id="s4">Step 4. Give feedback</h2>
+<ol>
+<li>Start a new chat. Leave the globe on <strong>Auto</strong>. Send this:</li>
+</ol>
+<pre class="prompt" data-name="the reading list">Give me five peer-reviewed journal articles on using silence and wait time in college classrooms. For each one, list the authors, year, title, journal, volume, pages, and DOI. No commentary, just the list.</pre>
+<ol start="2">
+<li>Read the list. Do all five fit the request?</li>
+<li>Send this in the <strong>same chat</strong>:</li>
+</ol>
+<pre class="prompt" data-name="feedback on the list">Check your list against my request. I asked for peer-reviewed journal articles about college classrooms. Which of these five do not fit, and why? Replace only those.</pre>
+<p>What got better? Did anything get worse?</p>
+<h3>Ask without giving away the answer you expect</h3>
+<p>An AI often goes along with you, even when you are wrong. People call this <strong>sycophancy</strong>. Your wording can invite it or prevent it.</p>
+<div class="scroll" tabindex="0" role="region" aria-labelledby="lead-cap"><table>
+<caption id="lead-cap">Leading and neutral ways to give feedback</caption>
+<thead><tr><th scope="col">Leading</th><th scope="col">Neutral</th></tr></thead>
+<tbody>
+<tr><td>“That’s not right.”</td><td>“List the evidence. Then tell me whether you were right.”</td></tr>
+<tr><td>“What did you get wrong?”</td><td>“Is anything here wrong? If not, say so.”</td></tr>
+<tr><td>“I think X. Do you agree?”</td><td>“Give me the best case for X and the best case against it.”</td></tr>
+</tbody></table></div>
+<div class="js" hidden><label for="s4-note">One piece of feedback that worked</label>
+<textarea id="s4-note" data-save data-label="One piece of feedback that worked" rows="2"></textarea>
+</div>
+</section>
+
+<section aria-labelledby="s5">
+<p class="time">11:30 to 11:50</p>
+<h2 id="s5">Step 5. Test your own prompt</h2>
+<p>Choose a prompt from Day 1, or ask a question from your field that you can answer yourself. Work with a partner if you like.</p>
+<ol>
+<li>Send it in two or three new chats. What changed between the answers?</li>
+<li>Pool the answers with the prompt from Step 2. Change “studies” to whatever you need checked.</li>
+<li>Give feedback in the same chat. You can use one of these:</li>
+</ol>
+<pre class="prompt" data-name="specific feedback">The part about [name the part] is a problem because [reason]. I wanted [what you want]. Fix that and keep the rest the same. Then tell me what you changed.</pre>
+<pre class="prompt" data-name="claim by claim">Go through your answer one claim at a time. For each claim, say how sure you are and what source would settle it. If something is wrong, fix it. If nothing is wrong, say so.</pre>
+<ol start="4"><li>Open one source, or check one number, yourself.</li><li>Rewrite your prompt so that the first answer comes out better next time.</li></ol>
+<div class="js" hidden>
+<label for="before">My prompt before</label>
+<textarea id="before" data-save data-label="My prompt before" rows="3"></textarea>
+<label for="after">My prompt after</label>
+<textarea id="after" data-save data-label="My prompt after" rows="3"></textarea>
+<label for="why">What I changed, and why</label>
+<textarea id="why" data-save data-label="What I changed, and why" rows="2"></textarea>
+<label for="me">What only I caught</label>
+<textarea id="me" data-save data-label="What only I caught" rows="2"></textarea>
+</div>
+<div class="check"><h3>On track</h3><p>You can show someone your prompt before and after, and say what changed.</p></div>
+<h3>If you finish early</h3>
+<ul>
+<li><strong>Ask a different model.</strong> Send your prompt to another AI service the university approves, or use Goose with Kimi. Add that answer to your pool. Two models can catch different mistakes. They can also share one.</li>
+<li><strong>Trade.</strong> Check a claim in your partner’s answer.</li>
+</ul>
+</section>
+
+<section aria-labelledby="keep">
+<h2 id="keep">Keep these</h2>
+<ul>
+<li><strong>Ask more than once.</strong> Check first whatever changes between answers.</li>
+<li><strong>Do not treat agreement as proof.</strong> A model can make the same mistake every time, and several models can share it.</li>
+<li><strong>Give feedback.</strong> Name the problem and what you want. Do not hint at the answer.</li>
+<li><strong>Open at least one source yourself.</strong> The AI’s check can be wrong too.</li>
+</ul>
+<div class="js noprint" hidden>
+<button type="button" id="download">Download my notes</button>
+<button type="button" id="print">Print this page</button>
+<button type="button" id="clear">Erase my notes</button>
+<div id="confirm" hidden><p><strong>Erase everything you typed on this page?</strong> You cannot undo this.</p>
+<button type="button" id="clear-yes">Yes, erase</button><button type="button" id="clear-no">No, keep them</button></div>
+<p class="status" id="save-note" role="status"></p>
+</div>
+<noscript><p>Saving notes needs JavaScript. Please use the paper sheet.</p></noscript>
+</section>
+
+<section aria-labelledby="help">
+<h2 id="help">If you get stuck</h2>
+<ul>
+<li><strong>Your three answers all match.</strong> Look at your neighbor’s. You can also open one of the studies and see whether it exists.</li>
+<li><strong>The answer lists sources it looked up.</strong> The globe is probably on Auto. Start a new chat and set it to Off.</li>
+<li><strong>Vandal Chat is slow.</strong> Work with a neighbor and share one chat.</li>
+</ul>
+</section>
+</div></main>
+<footer><div class="wrap"><p>Made for AI Bootcamp 2.0 by the University of Idaho’s bootcamp facilitators. Page updated December 31, 2026. <a href="../">Go to the Day 1 activity</a>.</p>
+<p>If any part of this page does not work with your assistive technology, tell a facilitator and we will give you the activity another way.</p></div></footer>
+<script src="day2.js"></script>
+</body></html>
