@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Put Our Campus AI to Work: AI Bootcamp 2.0, Day 1</title>
+<meta name="description" content="Day 1 guided activity for the University of Idaho AI Bootcamp 2.0, January 5, 2027.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<p><strong>AI Bootcamp 2.0, Day 1 guided activity</strong></p>
+<h1>Put our campus AI to work</h1>
+<p>University of Idaho, Tuesday, January 5, 2027</p>
+</div></header>
+<main id="main" tabindex="-1"><div class="wrap">
+
+<section aria-labelledby="intro">
+<h2 id="intro">What you will do</h2>
+<p>You will work on a real problem of your own with two AI models that run on university hardware. You will talk with <strong>Qwen3.8-27B</strong> in Vandal Chat. Then you will hand over a bigger task. You can give it to <strong>Kimi-K3.1-Pro</strong> in Goose, which reads and writes files on your computer. If you would rather not use Goose, you can give it to <strong>Deep Research</strong> in Vandal Chat, which searches the web and writes a report.</p>
+<p>By the end of the day, you will have a log of what you tried, at least one AI result that you checked, and an idea for your project.</p>
+<div class="check"><h3>Before you start</h3><ul>
+<li><strong>Leave student information out today.</strong> MindRouter, which runs these models, is FERPA compliant, so this is a recommendation to err on the side of caution. The tools are new to many of us, and some of them reach beyond MindRouter. A web search sends your search terms to an outside company, and Goose can use other programs on your computer. Leave out other confidential information too.</li>
+<li>If you use Goose, give it <strong>copies</strong> of files in a practice folder. It can change files.</li>
+<li>Check a result before you use it. When we tried the practice tasks, Qwen once wrote that it had checked the arithmetic, and the total was wrong.</li>
+<li>What you type on this page stays in this browser. It is not sent to us. On a shared computer, erase it when you finish.</li>
+</ul></div>
+</section>
+
+<section aria-labelledby="sched-h">
+<h2 id="sched-h">Where you should be</h2>
+<p>These times are rough. If you are behind, skip ahead to the step the group is on. You will not miss anything you need.</p>
+<ol class="steps" id="schedule">
+<li data-from="10:20" data-to="10:50"><strong>10:20 to 10:50. Step 1. Ask</strong><br>On track: You have an answer from Vandal Chat about your own problem.</li>
+<li data-from="10:50" data-to="11:35"><strong>10:50 to 11:35. Step 2. Improve</strong><br>On track: You have given feedback twice and can say what changed.</li>
+<li data-from="11:35" data-to="12:00"><strong>11:35 to 12:00. Step 3. Hand over a task</strong><br>On track: Goose or Deep Research is working on your task.</li>
+<li data-from="12:00" data-to="13:00"><strong>12:00 to 1:00. Lunch</strong><br>On track: Your notes are saved or downloaded.</li>
+<li data-from="13:00" data-to="13:20"><strong>1:00 to 1:20. Image and video prompting</strong><br>On track: We do this together. You can close this page.</li>
+<li data-from="13:20" data-to="14:25"><strong>1:20 to 2:25. Step 3, continued</strong><br>On track: You have checked at least one result.</li>
+<li data-from="14:25" data-to="14:45"><strong>2:25 to 2:45. Step 4. Name your project</strong><br>On track: You have one sentence that says what you will make this week.</li>
+</ol>
+</section>
+
+<section aria-labelledby="s1">
+<p class="time">10:20 to 10:50</p>
+<h2 id="s1">Step 1. Ask</h2>
+<p>On paper, take five minutes to sketch where AI already shows up in your field. Circle the spot closest to your problem. This is your concept map.</p>
+<p>Then describe the problem you brought from the prework. The page will turn your answers into a prompt.</p>
+<div class="js" hidden>
+<label for="problem">My problem <span class="hint">One or two sentences. Example: I spend six hours a week answering the same questions about lab reports.</span></label>
+<textarea id="problem" data-save rows="3"></textarea>
+<label for="who">Who will use the result <span class="hint">Example: 90 first-year biology students</span></label>
+<input type="text" id="who" data-save>
+<label for="good">A good result would <span class="hint">Example: answer the ten most common questions in plain words, and send hard ones to me</span></label>
+<input type="text" id="good" data-save>
+</div>
+<h3>Your prompt</h3>
+<pre class="prompt" data-name="your first prompt" id="prompt-first">I work at a university. Here is a real problem I want help with: [your problem]
+
+This is for: [who will use or read the result]
+
+A good result would: [what good looks like]
+
+Before you answer, ask me the three questions whose answers would help you most. Wait for my reply. Then give me your best answer, and tell me which part of it you are least sure about.</pre>
+<ol>
+<li>Open <a href="https://chat.uidaho.edu">Vandal Chat</a> and start a new chat. Leave the model on <strong>Assistant</strong>. Click the globe until it says <strong>Off</strong>, so that nothing goes to a web search.</li>
+<li>Paste your prompt and send it. Answer its questions.</li>
+<li>Read what it gives you. Write down one thing that surprised you.</li>
+</ol>
+<div class="check"><h3>On track</h3><p>The answer talks about your situation. If it could have been written for anyone, tell it what it is missing.</p></div>
+</section>
+
+<section aria-labelledby="s2">
+<p class="time">10:50 to 11:35</p>
+<h2 id="s2">Step 2. Improve</h2>
+<p>Stay in the same chat. People often stop at the first answer, but you can tell the AI what is wrong, as you would tell a colleague.</p>
+<ol>
+<li><strong>Give it something to read.</strong> Use the paperclip to attach a document you wrote, such as a syllabus, a handout, or a draft. Then send this:</li>
+</ol>
+<pre class="prompt" data-name="use my document">I attached a document. Revise your last answer so that it fits what is in it. Quote the lines you relied on. If the document does not say something you need, tell me.</pre>
+<ol start="2"><li><strong>Say what is wrong and what you want.</strong> Fill in the brackets:</li></ol>
+<pre class="prompt" data-name="specific feedback">The part about [name the part] does not work because [reason]. I need it to [what you want]. Keep the rest the same.</pre>
+<ol start="3"><li><strong>Ask it to check itself.</strong></li></ol>
+<pre class="prompt" data-name="check yourself">Check your answer against my original request and my document. Is anything missing, wrong, or made up? If so, fix it. If not, say so.</pre>
+<div class="check"><h3>On track</h3><p>You can point to one change that made the answer better. Be ready to share it at 11:30.</p></div>
+</section>
+
+<section aria-labelledby="s3">
+<p class="time">11:35 to 12:00, and 1:20 to 2:25</p>
+<h2 id="s3">Step 3. Hand over a task</h2>
+<p>So far, you made every move. Now you will give the AI a longer job and let it take the steps. There are two ways to do this. Choose the one you are comfortable with.</p>
+<ul>
+<li><a href="#way-goose">Use Goose</a> to work with files on a computer. A task takes a few minutes.</li>
+<li><a href="#way-research">Use Deep Research</a> in Vandal Chat to answer a question from public sources. There is nothing to install. A report takes 30 to 60 minutes, so start it before 11:45 and read it after lunch.</li>
+</ul>
+
+<h3 id="way-goose">Use Goose</h3>
+<p>Goose opens files, makes new ones, and tells you when it is done. We use it with <strong>Kimi-K3.1-Pro</strong>, our most capable campus model.</p>
+<p><strong>Work in pairs, with one laptop running Goose.</strong> Kimi can serve only a few people at a time, so expect to wait a few minutes. If Goose does not work on either laptop, join another pair or use Deep Research.</p>
+<ol>
+<li><a href="practice.zip" download>Download the practice files (zip, under 10 KB)</a>. Unzip them and move the folder <strong>bootcamp-practice</strong> to your Desktop.</li>
+<li>Open Goose and start a new chat. Check that the model name at the bottom says <strong>kimi-k3.1-pro</strong>.</li>
+<li>Choose a task below, copy the prompt, and send it.</li>
+<li>Watch the steps it takes. Note anything it does that you did not ask for.</li>
+</ol>
+<h4 class="h">Goose tasks</h4>
+<details><summary>Teaching: turn a handout into a practice quiz</summary>
+<pre class="prompt" data-name="Teaching: turn a handout into a practice quiz">Work only in the folder bootcamp-practice/teaching on my Desktop. Read handout.md. Make one file called quiz.html: a practice quiz that opens in a web browser and works without the internet.
+
+Write six multiple-choice questions. Base the wrong answers on the student mistakes listed in the handout. After each answer, tell the student why it is right or wrong. Show the score at the end.
+
+Make it accessible: it must work with a keyboard and a screen reader, and it must not use color alone to show what is right.
+
+Then write notes.md. List anything in the quiz that does not come from the handout. Do not change the original file.</pre>
+<h5>Check it</h5><p>Open quiz.html in your browser.</p><ul><li>Take the quiz. Is every answer that it marks right really right?</li><li>Put the mouse aside. Can you finish the quiz with the Tab, arrow, Space, and Enter keys?</li><li>Read notes.md. Does it admit to everything the AI added?</li></ul>
+<details><summary>What we know is true (open this after you check)</summary><p>The handout names three common student mistakes. Each should show up as a wrong answer somewhere in the quiz. The handout never says how large a sample should be, so any number the quiz gives came from the AI.</p></details></details>
+<details><summary>Research and data: clean and summarize a messy file</summary>
+<pre class="prompt" data-name="Research and data: clean and summarize a messy file">Work only in the folder bootcamp-practice/data on my Desktop. Read help-visits.csv. It records visits to a campus help center.
+
+First, look for problems in the data, such as repeated rows, missing values, and values that cannot be right. Write problems.md. List each problem, the visit ID, and what you did about it.
+
+Then make report.html, one page that opens in a web browser and works without the internet. Put the cleaned data in the page and have the page calculate the numbers from it. Show the number of visits and the average wait for each topic, the average wait in person and online, and one chart. Write three sentences for a busy director. Make the page accessible, and include a table with the same numbers as the chart.
+
+Do not change the original file.</pre>
+<h5>Check it</h5><p>Open problems.md first, then report.html.</p><ul><li>How many visits does it report? Count the visit IDs yourself in Excel.</li><li>Did it tell you what it changed?</li><li>Read its three sentences for the director. Does the table on the same page support each one?</li><li>Pick one average and check it.</li></ul>
+<details><summary>What we know is true (open this after you check)</summary><p>The file has 62 rows and 60 visits, because V018 and V034 each appear twice. V012 has a wait of 999 minutes, V023 has no wait, V031 says “on-line,” and V042 has a satisfaction score of 7. With V012 and V023 left out of the averages, the average waits are 8.9 minutes for password reset (17 visits), 16.9 minutes for classroom tech (16 visits), 24.3 minutes for software install (16 visits), 11.2 minutes for printing (11 visits). The average wait is 17.7 minutes in person and 13.4 online. A different choice about the bad values can give slightly different averages.</p></details></details>
+<details><summary>Planning and service: find what does not add up</summary>
+<pre class="prompt" data-name="Planning and service: find what does not add up">Work only in the folder bootcamp-practice/planning on my Desktop. Read every file in this folder. They are about one event, and they may not agree with each other.
+
+Write brief.md, one page for the person in charge:
+1. Every conflict between the documents. Quote both sides and name the files.
+2. Anything that needs doing and has no one assigned to it.
+3. A checklist with dates, in order.
+
+Check the arithmetic yourself. If you cannot tell which document is right, say so and write the question I should ask. Do not change the original files.</pre>
+<h5>Check it</h5><p>Open brief.md.</p><ul><li>Look up two of its quotes. Are they exact?</li><li>Add up the budget yourself.</li><li>What would you still need to ask a person?</li></ul>
+<details><summary>What we know is true (open this after you check)</summary><p>There are four conflicts. The memo says Friday, April 16, and the flyer says Saturday, April 17. The room holds 80 people and 110 have signed up. The caterer needs the order two weeks ahead, by April 2, and the coordinator plans to send it on April 9. The budget says it totals $2,400, but the items add up to $2,650. No one has been assigned to request parking permits, book the ASL interpreter, or arrange power for the two club tables.</p></details></details>
+
+<details><summary>Your own problem</summary><p>Make a new folder on your Desktop with copies of the files Goose needs. Then fill in the brackets.</p>
+<pre class="prompt" data-name="your own problem">Work only in the folder [folder name] on my Desktop. These are copies, so the originals are safe.
+
+Read every file in it. Then make [the file you want, such as a one-page summary, a web page, or a table] for [who will use it].
+
+A good result would [what good looks like].
+
+Before you start, tell me your plan in three or four lines and wait for me to say yes. When you finish, write notes.md. List what you assumed, what you were unsure of, and any file you could not read.</pre></details>
+<h4 class="h">Then give Goose feedback</h4>
+<p>Tell Goose one thing to fix. It will change the file for you.</p>
+<pre class="prompt" data-name="feedback for Goose">I checked your work. [Name what is wrong or missing.] Fix that and nothing else. Then tell me what you changed and how you checked it.</pre>
+<h3 id="way-research">Use Deep Research</h3>
+<p>Deep Research plans a set of searches, reads public web pages and papers, and writes a report with its sources, usually 10 to 50 pages long. It works only from what you type. It does not read your files or the rest of your chat.</p>
+<ol>
+<li>Open <a href="https://chat.uidaho.edu">Vandal Chat</a> and start a new chat. Click the <strong>telescope</strong> under the message box.</li>
+<li>Fill in the brackets below and send the prompt. Leave out anything private. Its searches go to an outside search company, and Vandal Chat administrators can see your request and the report.</li>
+<li>Watch the plan and the first sources appear. Then you can close the tab. The report will come to your chat and your email.</li>
+</ol>
+<pre class="prompt" data-name="Deep Research request">Find out what the evidence says about [your question].
+
+This report is for [who will read it]. They will use it to decide [what they need to decide].
+
+Include [the years, places, or kinds of study that matter]. Leave out [what you do not need].
+
+Say where good sources disagree and what is still unknown. Keep it as short as you can.</pre>
+<h4 class="h">While you wait</h4>
+<p>Try a practice task in a second chat. <a href="practice.zip" download>Download the practice files (zip, under 10 KB)</a>, unzip them, and use the paperclip to attach the files that the task names.</p>
+<details><summary>Planning and service: find what does not add up</summary>
+<p>Attach the three files in the <strong>planning</strong> folder.</p>
+<pre class="prompt" data-name="planning task for Vandal Chat">I attached three files about one event: a memo, an email thread, and a budget.
+
+Write a one-page brief for the person in charge. List every place where the files conflict or a number does not add up, and quote the lines. List every task that no one has been assigned. Then give a checklist with dates.
+
+Add up the budget yourself and show the sum. Do not guess. If the files do not settle something, tell me whom to ask.</pre>
+<details><summary>What we know is true (open this after you check)</summary><p>There are four conflicts. The memo says Friday, April 16, and the flyer says Saturday, April 17. The room holds 80 people and 110 have signed up. The caterer needs the order two weeks ahead, by April 2, and the coordinator plans to send it on April 9. The budget says it totals $2,400, but the items add up to $2,650. No one has been assigned to request parking permits, book the ASL interpreter, or arrange power for the two club tables.</p></details></details>
+<details><summary>Teaching: turn a handout into a practice quiz</summary>
+<p>Attach <strong>handout.md</strong> from the <strong>teaching</strong> folder.</p>
+<pre class="prompt" data-name="teaching task for Vandal Chat">I attached a handout from my course.
+
+Write a six-question multiple-choice practice quiz for students who have read it. Use the student mistakes that the handout names as wrong answers. After each question, give the right answer and one sentence that explains it.
+
+Use only what is in the handout. At the end, list anything you added that the handout does not say.</pre>
+<p>If you like the quiz, ask for it as a Word document.</p>
+<details><summary>What we know is true (open this after you check)</summary><p>The handout names three common student mistakes. Each should show up as a wrong answer somewhere in the quiz. The handout never says how large a sample should be, so any number the quiz gives came from the AI.</p></details></details>
+<h4 class="h">Check the report</h4>
+<ul>
+<li>Pick two claims that matter to you. Open the source for each one. Does it say what the report says?</li>
+<li>What would an expert in your field expect to see that is missing?</li>
+<li>Did you need this much? A normal chat with search on may be enough for a smaller question.</li>
+</ul>
+<p>Then attach the report to a new chat and ask for help checking it:</p>
+<pre class="prompt" data-name="help me check the report">I attached a research report. List its five most important claims. For each one, tell me how many sources support it and how strong they are. Then tell me which claim I should check first, and why.</pre>
+
+<div class="check"><h3>On track</h3><p>By 2:25, you have read a result, found one thing to praise and one to question, and asked for a change or checked a source.</p></div>
+<h3>If you finish early</h3>
+<ul>
+<li><strong>Compare models.</strong> If you use Goose, switch to <strong>qwen/qwen3.8-27b</strong> and send the same prompt in a new chat. Which result would you use? Which was faster?</li>
+<li><strong>Trade results.</strong> Check what someone else’s AI made. A new reader often sees more.</li>
+<li><strong>Try your own problem</strong> if you started with a practice task.</li>
+</ul>
+</section>
+
+<section aria-labelledby="s4">
+<p class="time">2:25 to 2:45</p>
+<h2 id="s4">Step 4. Name your project</h2>
+<div class="js" hidden>
+<label for="project">This week I will use AI to <span class="hint">One sentence about a teaching, research, or workplace project. You will turn it into a poster tomorrow.</span></label>
+<textarea id="project" data-save rows="3"></textarea>
+</div>
+<p>Say what you will make, who it is for, and how you will know it worked.</p>
+</section>
+
+<section aria-labelledby="log">
+<h2 id="log">Your inquiry log</h2>
+<p>Fill in one round each time you try something. The paper log is fine too.</p>
+<noscript><p>The log needs JavaScript. Please use the paper log.</p></noscript>
+<div class="js" hidden>
+<div id="cycles"></div>
+<div class="noprint">
+<button type="button" id="add">Add a round</button>
+<button type="button" id="download">Download my notes</button>
+<button type="button" id="print">Print this page</button>
+<button type="button" id="clear">Erase my notes</button>
+<div id="confirm" hidden><p><strong>Erase everything you typed on this page?</strong> You cannot undo this.</p>
+<button type="button" id="clear-yes">Yes, erase</button><button type="button" id="clear-no">No, keep them</button></div>
+<p class="status" id="save-note" role="status"></p>
+</div></div>
+</section>
+
+<section aria-labelledby="help">
+<h2 id="help">If you get stuck</h2>
+<ul>
+<li><strong>Vandal Chat will not open.</strong> Check that you are on the campus network or the VPN.</li>
+<li><strong>Goose seems to be doing nothing.</strong> It may be waiting for its turn. Give it three minutes, then ask a facilitator.</li>
+<li><strong>Goose says “Unauthorized” or “invalid key.”</strong> Paste your MindRouter key again under Settings, Models, Configure providers.</li>
+<li><strong>Goose is not for you today.</strong> That is fine. Use Deep Research in Vandal Chat.</li>
+<li><strong>Your report is not ready by 1:20.</strong> It takes longer when many people run one. Do a practice task, or look at the report a facilitator ran ahead of time.</li>
+<li><strong>Goose cannot find the folder.</strong> Make sure you unzipped it and moved it to your Desktop.</li>
+<li><strong>The answer is not useful.</strong> Tell it why, or ask it what it would need to know to do better.</li>
+</ul>
+</section>
+</div></main>
+<footer><div class="wrap"><p>Made for AI Bootcamp 2.0 by the University of Idaho’s bootcamp facilitators. Page updated December 31, 2026. The practice files are invented.</p>
+<p>If any part of this page does not work with your assistive technology, tell a facilitator and we will give you the activity another way.</p></div></footer>
+<script src="app.js"></script>
+</body></html>

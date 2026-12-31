@@ -1,0 +1,63 @@
+visit_id,week,topic,mode,wait_minutes,satisfaction_1_to_5
+V001,2,Printing,Online,11,4
+V002,7,Software install,Online,23,5
+V003,2,Classroom tech,In person,22,3
+V004,8,Password reset,Online,7,3
+V005,8,Software install,In person,31,2
+V006,4,Software install,In person,26,3
+V007,1,Classroom tech,In person,24,4
+V008,1,Password reset,In person,9,5
+V009,7,Classroom tech,In person,17,4
+V010,8,Password reset,Online,12,4
+V011,3,Software install,In person,25,4
+V012,4,Printing,Online,999,4
+V013,2,Classroom tech,In person,19,3
+V014,2,Software install,Online,23,3
+V015,2,Software install,Online,24,2
+V016,1,Software install,Online,19,3
+V017,2,Software install,In person,31,3
+V018,2,Password reset,In person,10,5
+V019,1,Password reset,Online,3,5
+V020,4,Classroom tech,Online,14,3
+V018,2,Password reset,In person,10,5
+V021,7,Printing,In person,19,4
+V022,2,Password reset,Online,7,4
+V023,8,Password reset,Online,,5
+V024,1,Password reset,In person,6,4
+V025,7,Printing,In person,13,5
+V026,6,Software install,In person,23,3
+V027,2,Password reset,In person,14,5
+V028,2,Classroom tech,Online,14,4
+V029,1,Printing,In person,13,4
+V030,8,Classroom tech,Online,17,3
+V031,2,Password reset,on-line,10,5
+V032,7,Printing,Online,7,5
+V033,4,Classroom tech,In person,21,4
+V034,2,Software install,Online,22,3
+V035,8,Password reset,In person,15,5
+V036,5,Password reset,Online,10,5
+V037,7,Printing,Online,7,2
+V038,8,Software install,In person,25,3
+V039,4,Software install,Online,25,4
+V040,5,Classroom tech,In person,19,4
+V041,1,Classroom tech,Online,11,4
+V042,1,Classroom tech,In person,15,7
+V043,2,Printing,In person,15,2
+V044,7,Classroom tech,In person,17,5
+V045,1,Software install,Online,17,3
+V034,2,Software install,Online,22,3
+V046,6,Printing,In person,16,4
+V047,4,Classroom tech,In person,19,4
+V048,7,Password reset,Online,1,4
+V049,2,Password reset,In person,8,5
+V050,8,Classroom tech,In person,21,5
+V051,3,Password reset,Online,5,4
+V052,4,Software install,Online,22,4
+V053,8,Software install,Online,24,4
+V054,7,Classroom tech,In person,11,5
+V055,2,Printing,Online,3,5
+V056,4,Password reset,In person,14,4
+V057,7,Classroom tech,Online,10,4
+V058,2,Software install,In person,28,4
+V059,1,Printing,In person,8,5
+V060,1,Password reset,In person,11,5
